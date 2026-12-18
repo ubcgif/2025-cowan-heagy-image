@@ -41,13 +41,11 @@ project:
     - Airborne magnetotellurics
     - Natural source electromagnetics
     - Inversion
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: dccowan_image_2025.pdf
-      static: true
     - title: slides
       url: dccowan_image_2025_slides.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
